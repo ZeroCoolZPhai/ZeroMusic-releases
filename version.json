@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "apkUrl": "https://github.com/ZeroCoolZPhai/ZeroMusic-releases/releases/download/v1.0.7/ZeroMusic-1.0.7-release.apk",
-  "sha256": "a7c2d260258aa1b66b316cced67e11806766d793286a9f9d9272ff69b19bfc86",
-  "changelog": "Release v1.0.7: Add YouTube Music WebView login, SAPISIDHASH auth, encrypted cookies, and Watch History sync",
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "apkUrl": "https://github.com/ZeroCoolZPhai/ZeroMusic-releases/releases/download/v1.0.8/ZeroMusic-1.0.8-release.apk",
+  "sha256": "5fe33eabe9ae111ce00528e5fc64ebc5233749109893863ad95c93b526f98a65",
+  "changelog": "Release v1.0.8: YouTube Music-style Android Auto (4 tabs, grouped Home shelves, playlists, voice search, Up Next sync) and 30-min update check cooldown",
   "mandatory": false
 }
