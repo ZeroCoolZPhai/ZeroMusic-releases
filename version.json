@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "apkUrl": "https://github.com/ZeroCoolZPhai/ZeroMusic-releases/releases/download/v1.0.6/ZeroMusic-1.0.6-release.apk",
-  "sha256": "464d9a542c2b2b0a446759a10361b9f492928c08ed9bc9eab1d51e878f7a5583",
-  "changelog": "Release v1.0.6: Add personalized Home shelves (Quick Picks & Listen Again) and Pull-to-Refresh",
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "apkUrl": "https://github.com/ZeroCoolZPhai/ZeroMusic-releases/releases/download/v1.0.7/ZeroMusic-1.0.7-release.apk",
+  "sha256": "a7c2d260258aa1b66b316cced67e11806766d793286a9f9d9272ff69b19bfc86",
+  "changelog": "Release v1.0.7: Add YouTube Music WebView login, SAPISIDHASH auth, encrypted cookies, and Watch History sync",
   "mandatory": false
 }
