@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.8",
-  "apkUrl": "https://github.com/ZeroCoolZPhai/ZeroMusic-releases/releases/download/v1.0.8/ZeroMusic-1.0.8-release.apk",
-  "sha256": "5fe33eabe9ae111ce00528e5fc64ebc5233749109893863ad95c93b526f98a65",
-  "changelog": "Release v1.0.8: YouTube Music-style Android Auto (4 tabs, grouped Home shelves, playlists, voice search, Up Next sync) and 30-min update check cooldown",
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "apkUrl": "https://github.com/ZeroCoolZPhai/ZeroMusic-releases/releases/download/v1.0.9/ZeroMusic-1.0.9-release.apk",
+  "sha256": "a0fcef5b5bb4896db7348b92043da95f7b4a252566812d0c993ec51fbb928985",
+  "changelog": "Release v1.0.9: Upgrade NewPipeExtractor to v0.27.1 to fix YouTube audio stream extraction",
   "mandatory": false
 }
