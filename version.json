@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.9",
-  "apkUrl": "https://github.com/ZeroCoolZPhai/ZeroMusic-releases/releases/download/v1.0.9/ZeroMusic-1.0.9-release.apk",
-  "sha256": "a0fcef5b5bb4896db7348b92043da95f7b4a252566812d0c993ec51fbb928985",
-  "changelog": "Release v1.0.9: Upgrade NewPipeExtractor to v0.27.1 to fix YouTube audio stream extraction",
+  "versionCode": 11,
+  "versionName": "1.0.10",
+  "apkUrl": "https://github.com/ZeroCoolZPhai/ZeroMusic-releases/releases/download/v1.0.10/ZeroMusic-1.0.10-release.apk",
+  "sha256": "862f8fe9b3c2216f64be51d2c31a1babf6a81d982f0bedb2b8653ab3acc1a520",
+  "changelog": "Release v1.0.10: Fix car/background playback stopping (WAKE_MODE_NETWORK, transition WakeLock, service STATE_ENDED fallback, auto-retry/skip, and resilient Up Next fallback)",
   "mandatory": false
 }
